@@ -1,0 +1,14 @@
+C:\Ngôn Ngữ LT\exfiile\obj\Debug\net9.0\exfiile.GeneratedMSBuildEditorConfig.editorconfig
+C:\Ngôn Ngữ LT\exfiile\obj\Debug\net9.0\exfiile.AssemblyInfoInputs.cache
+C:\Ngôn Ngữ LT\exfiile\obj\Debug\net9.0\exfiile.AssemblyInfo.cs
+C:\Ngôn Ngữ LT\exfiile\obj\Debug\net9.0\exfiile.csproj.CoreCompileInputs.cache
+C:\Ngôn Ngữ LT\exfiile\bin\Debug\net9.0\exfiile.exe
+C:\Ngôn Ngữ LT\exfiile\bin\Debug\net9.0\exfiile.deps.json
+C:\Ngôn Ngữ LT\exfiile\bin\Debug\net9.0\exfiile.runtimeconfig.json
+C:\Ngôn Ngữ LT\exfiile\bin\Debug\net9.0\exfiile.dll
+C:\Ngôn Ngữ LT\exfiile\bin\Debug\net9.0\exfiile.pdb
+C:\Ngôn Ngữ LT\exfiile\obj\Debug\net9.0\exfiile.dll
+C:\Ngôn Ngữ LT\exfiile\obj\Debug\net9.0\refint\exfiile.dll
+C:\Ngôn Ngữ LT\exfiile\obj\Debug\net9.0\exfiile.pdb
+C:\Ngôn Ngữ LT\exfiile\obj\Debug\net9.0\exfiile.genruntimeconfig.cache
+C:\Ngôn Ngữ LT\exfiile\obj\Debug\net9.0\ref\exfiile.dll
